@@ -1,16 +1,4 @@
-# Entorno virtual
-venv/
-ENV/
-
-# Archivos de Python
+```
 __pycache__/
 *.pyc
-*.pyo
-
-# Archivos de entorno
-.env
-*.log
-
-# Sistema
-.DS_Store
-Thumbs.db
+```
